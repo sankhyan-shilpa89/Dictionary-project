@@ -1,0 +1,327 @@
+/* Inport Google Font - Poppins */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600:700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+/* This rule applies to all elements.
+Removes margins and paddings for consistency.
+Uses box-sizing to make padding and border not affect the element’s width and height.
+Sets the font to Poppins for the whole page. */
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAARIAAAC4CAMAAAAYGZMtAAAAbFBMVEUCAgL///85OTn8/Pzz8/P4+Pjw8PC2trbBwcF7e3vv7++goKCAgIDs7Ozh4eGPj4+urq6Xl5fV1dVpaWnLy8umpqaUlJSHh4d0dHTS0tLe3t67u7vFxcWjo6Nubm7MzMxhYWFQUFAzMzNVVVVraXxXAAACt0lEQVR4nO3W626jOhSG4a5Z5mDABhPOoUk7+/7vcbsJSaO0P0ajoq0tvU8EshOCsj7ZZL28AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD+wi88eRE8IZIv9o1Evxnodvr66ePb+vDu8z2exj9tn0hU9V79dmyFqjyU/nHZ5bhceXFLRJ9veBvcT7vZJZJLmZm5Fm8SSfUWg3xMt1GWXjP4LHGbnMNZpGu1CWXehdAY04i0Qyc+5FL0ZaJ9nCTNTsnstHGMT6a2EKOJ6dekWqRwYgpjnIZYjNd4mMolSbzSqbpUEmfS4pqbqfzJ5e+ZONeXxi8HPfwSsW5aTr6emy4rl8ElYn/vtFz2iSSte38arB/c2thxfW+WEOZQNUO//FP7cSiTOqyjr52kVWibOg6DDdZfN5DRyfljXBk6xZVWdtqeRFOxeS3rkKT1+fgW0qSdnnfXD9knEmczY12WVe7Y9LOctB7LvprdKdfRHzOxfSk6vq1x98TKD3ruKx/mtRF9dzGJ8iiSxw/WUsRPIskh3rPPfC1dLW6Ml3VVzOt/tXHUhP4jkrHImtc51lxmqalmKYa4NvJepqyO+6MZNc1fRd6SvKl8OeeZqI+PmjKLt4gTOfm4SI7XSF4bSd5iWH3SVqm0MZLTLj99t40TRv9qunm2ddfapRyLupob7+ra5daVNpfSHhuTrXUaqrmthqR3+TLHVRO3jj9Mh6KzU9vGVDTE5804lcvBHvx5KrW1tjhPVSH1FIpdfvx/2ap9v/D3/Yf9A3v1Jfd/Xb2/bk3aZ2O29SRbN3Kb3FuaS9fy2ePotb+5nXWnp+teq+Teot67tW36WIhu3dmX0vThiq1N01vMt5nIN1/8Ef8CjEwqKwuWGakAAAAASUVORK5CYII=");
+  background-repeat: no-repeat;
+  opacity: 1;
+
+  /* background-color: rgb(138, 93, 190);  */
+}
+
+/* Use Flexbox to center the content both vertically and horizontally.
+The background color is set to blueviolet.
+It uses 100vh (viewport height) to ensure the body fills the screen height */
+.wrapper {
+  width: 420px;
+  /* background-color: #f8f1f1; */
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_Q987437tO01Beedlj0tgxsV5U5CurGz8gA&s");
+  border-radius: 7px;
+  padding: 28px 28px 45px;
+}
+/* Sets a fixed width of 420px.
+Has a white background and rounded corners (7px).
+Applies padding inside the wrapper for spacing. */
+.wrapper header {
+  font-size: 28px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.wrapper .Search {
+  position: relative;
+  margin: 35px 0 18px;
+}
+/* Positioned relative for placing the search icons inside it.
+Adds some vertical margin for spacing. */
+
+.Search input {
+  height: 53px;
+  width: 100%;
+  outline: none;
+  font-size: 16px;
+  padding: 0 42px;
+  border-radius: 5px;
+  border: 1px solid #9e2323;
+}
+/* Full width, with height: 53px.
+No outline when focused.
+Uses padding for space inside the input field and a border.
+The border is gray by default but turns blue when focused. */
+.Search input:focus {
+  padding: 0 41px;
+  border: 2px solid #070718;
+}
+.Search input::placeholder {
+  color: #beb6b6;
+}
+
+.Search :where(i, span) {
+  position: absolute;
+  top: 50%;
+  color: #997f7f;
+  transform: translateY(-50%);
+}
+.Search i {
+  left: 18px;
+  font-size: 16px;
+  pointer-events: none;
+}
+.Search input:focus i {
+  color: #3842d6;
+}
+
+.Search span {
+  right: 15px;
+  font-size: 18px;
+  cursor: pointer;
+  display: none;
+}
+
+.Search input:valid ~ span {
+  display: block;
+}
+
+.wrapper .active ul {
+  display: block;
+}
+/* 
+Positioned absolutely within the input field.
+The search icon (i) is on the left and doesn’t interact with clicks.
+The close icon (span) is on the right and only shows up when the input has text (controlled by :valid) */
+
+.wrapper ul li {
+  display: flex;
+  margin-bottom: 14px;
+  padding-bottom: 17px;
+  justify-content: space-between;
+  border-bottom: 1px solid #c7c4c4;
+}
+
+/* Uses Flexbox to space out the word and its details.
+Adds margins and borders for separation between items. */
+
+.wrapper ul li:last-child {
+  margin-bottom: 0px;
+  padding-bottom: 0px;
+  border-bottom: 0px;
+}
+.wrapper ul {
+  height: 303px;
+  opacity: 1;
+}
+
+/* :last-child is a CSS pseudo-class that selects the last child element within a parent element.
+ In this case, it's applied to the last li inside the ul (unordered list) */
+/* 
+ The idea is to remove the bottom margin, padding,
+  and border for the last item in the list, to ensure that there's no extra space or border at the very bottom of the list. */
+ul .word p {
+  font-size: 22px;
+  font-weight: 500;
+}
+
+ul .word span {
+  font-size: 12px;
+  color: #bcb6b6;
+}
+ul .word i {
+  cursor: pointer;
+  font-size: 15px;
+  color: #4d3a3a;
+}
+
+ul .content {
+  max-height: 215px;
+  overflow-y: auto;
+}
+ul .content::-webkit-scrollbar {
+  width: 0px;
+}
+/* The word itself (p) is larger and bold.
+Part of speech (span) is smaller and gray.
+Volume icon (i) is clickable and gray. */
+
+.content li .detail {
+  padding-left: 10px;
+  border-radius: 4px 0 0 4px;
+  border-left: 3px solid #4f5aef;
+}
+.content li .detail p {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.content li .detail span {
+  /*for color meaning example*/
+  font-size: 15px;
+  color: #f3f3f7;
+}
+
+/*type a word and press enter or use voice command.*/
+.info-text {
+  color: rgb(129, 134, 130); /* Change this to your preferred color */
+  font-size: 16px; /* Adjust the size */
+}
+
+header {
+  color: #0e8da3f4; /* Change this to your preferred color */
+  font-weight: bold; /* Make it bold */
+  text-align: center; /* Center align the text */
+  padding: 10px; /* Add some space around the text */
+}
+
+/* Style for Meaning */
+
+.meaning {
+  color: rgb(83, 151, 125); /* Change this to your preferred color */
+}
+
+/* Style for Example */
+.example {
+  color: rgb(83, 151, 125); /* Change this to your preferred color */
+}
+
+/* Style for Synonyms */
+.synonyms {
+  color: rgb(83, 151, 125); /* Change this to your preferred color */
+}
+
+/* 
+Padding and a blue left border for styling.
+The label (p) is bold.
+The description (span) is gray. */
+.synonyms .detail .list {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* Allows items to wrap to the next line if needed */
+.synonyms .detail .list span {
+  cursor: pointer;
+  margin-right: 5px;
+  text-decoration: underline;
+}
+
+/* Synonyms are listed in a flex container and wrapped to the next line.
+Each synonym is clickable and underlined */
+/* CSS to style the voice button */
+/* Styling for the Voice Command Button */
+/* Updated Search Container */
+.Search {
+  display: flex;
+  align-items: center;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+#wordInput {
+  padding: 10px 15px;
+  font-size: 16px;
+  flex-grow: 1;
+  border: 1px solid #c4c2c2;
+  border-radius: 5px;
+  padding-right: 90px; /* Space for voice and close buttons */
+}
+
+/* Voice Button */
+.voice-btn {
+  background-color: #eef3f5;
+  border: none;
+  color: white;
+  width: 32px;
+  height: 32px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+
+  position: absolute;
+  right: 40px; /* Moves before the close button */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.voice-btn:hover {
+  background-color: #c2dddd;
+}
+
+.voice-btn:focus {
+  outline: none;
+}
+
+/*this is add for popup voice message*/
+
+/* Voice Popup Styling */
+.voice-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 150px;
+  height: 150px;
+  background: rgba(5, 7, 16, 0.8);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 15px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+}
+
+/* Popup active state */
+.voice-popup.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Inner Content */
+.popup-content {
+  /* display: flex; */
+  flex-direction: row-reverse;
+  align-items: center;
+}
+
+/* Popup Icons */
+.popup-icon {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 10px;
+  animation: pulse 1.5s infinite ease-in-out; /* Pulse effect */
+}
+
+/* Microphone Pulse Effect */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

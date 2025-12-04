@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dictionary App</title>
+    <link rel="stylesheet" href="index.css" />
+    <!--cdn links for icons-->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Voice Popup -->
+    <div id="voicePopup" class="voice-popup">
+      <div class="popup-content">
+        <!-- <img id="voicePopupImage" src="mic-icon.png" alt="microphone" class="popup-icon"> -->
+        <p id="voicePopupText">🎙️</p>
+      </div>
+    </div>
+    <div class="wrapper">
+      <!--A container for the whole app-->
+      <header>English Dictionary</header>
+      <div class="Search">
+        <input
+          type="text"
+          placeholder="Search a Word"
+          required
+        /><!--The input field where the user can type a word to search-->
+        <!-- Voice Command Button -->
+        <button id="voiceButton" class="voice-btn">🎙️</button>
+        <i class="fas fa-search"><!--Search icon (from Font Awesome).--> </i>
+        <span class="material-icons">close</span
+        ><!--close icon (from Material Icons).-->
+      </div>
+      <p class="info-text">type a word and press enter or use voice command.</p>
+      <br />
+      <ul>
+        <li class="word">
+          <div class="detail">
+            <p></p>
+            <span></span>
+          </div>
+          <i class="fas fa-volume-up"></i
+          ><!--Icon to represent pronunciation.-->
+        </li>
+        <div class="content">
+          <!-- Contains the meaning, example, and synonyms for the word-->
+          <li class="meaning">
+            <div class="detail">
+              <p>Meaning</p>
+              <span>____</span>
+            </div>
+          </li>
+          <li class="example">
+            <div class="detail">
+              <p>Example</p>
+              <span>___</span>
+            </div>
+          </li>
+          <li class="synonyms">
+            <div class="detail">
+              <p>Synonyms</p>
+              <div class="list"></div>
+            </div>
+          </li>
+        </div>
+      </ul>
+    </div>
+    <!-- Voice Recognition Popup --><!--add this-->
+    <div id="voicePopup" class="voice-popup">
+      <h2>Google</h2>
+      <div class="mic-icon">🎤</div>
+      <p id="statusText">Try saying something...</p>
+      <button class="close-btn" onclick="closePopup()">Close</button>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
